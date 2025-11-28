@@ -1,0 +1,2 @@
+# Edipoaw.ss
+PIXMANIA10
